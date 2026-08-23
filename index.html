@@ -24,16 +24,31 @@
     integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
 
   <style>
+    html {
+      background-color: #121212; /* Warna gelap agar saat ditarik (scroll) tidak ada ruang putih */
+    }
+
     body {
       font-family: 'Inter', sans-serif;
-      background-image: url('img/background.png');
-      background-size: cover;
-      background-position: center;
-      background-attachment: fixed;
-      min-height: 100vh;
       color: #fff;
       margin: 0;
       padding: 0;
+      min-height: 100vh;
+      min-height: 100dvh; /* Mengatasi masalah ukuran layar (address bar) di Safari iOS */
+    }
+
+    /* Trik untuk mengatasi background-attachment: fixed yang sering error di iPhone */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('img/background.png');
+      background-size: cover;
+      background-position: center;
+      z-index: -1;
     }
 
     /* Mobile First Styling */
