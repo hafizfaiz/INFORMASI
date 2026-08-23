@@ -78,8 +78,8 @@
       transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
       border: 1px solid rgba(255, 255, 255, 0.1);
       box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-      backdrop-filter: blur(5px);
       -webkit-backdrop-filter: blur(5px);
+      backdrop-filter: blur(5px);
     }
 
     .btn-linktree i {
@@ -153,6 +153,102 @@
     .btn-vizstore {
       background: linear-gradient(135deg, #ff416c, #ff4b2b);
     }
+
+    .btn-email {
+      background: linear-gradient(135deg, #0072ff, #00c6ff);
+    }
+
+    /* Glassmorphism Container */
+    .glass-container {
+      background: rgba(255, 255, 255, 0.05);
+      -webkit-backdrop-filter: blur(15px);
+      backdrop-filter: blur(15px);
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 40px 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 650px;
+      margin: 0 auto;
+      animation: fadeIn 1s ease-out;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .profile-img {
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    h1 {
+      animation: fadeIn 1s ease-out;
+    }
+
+    .btn-linktree {
+      animation: slideUp 0.6s ease-out both;
+    }
+
+    .social-buttons a:nth-child(1) {
+      animation-delay: 0.1s;
+    }
+
+    .social-buttons a:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+
+    .social-buttons a:nth-child(3) {
+      animation-delay: 0.3s;
+    }
+
+    .social-buttons a:nth-child(4) {
+      animation-delay: 0.4s;
+    }
+
+    .social-buttons a:nth-child(5) {
+      animation-delay: 0.5s;
+    }
+
+    .social-buttons a:nth-child(6) {
+      animation-delay: 0.6s;
+    }
+
+    .social-buttons a:nth-child(7) {
+      animation-delay: 0.7s;
+    }
+
+    .social-buttons a:nth-child(8) {
+      animation-delay: 0.8s;
+    }
+
+    /* Desktop Adjustments for Glass Container */
+    @media (min-width: 768px) {
+      .glass-container {
+        padding: 60px 50px;
+        border-radius: 32px;
+      }
+    }
   </style>
 </head>
 
@@ -161,46 +257,58 @@
   <div class="container py-5">
     <div class="row justify-content-center">
       <div class="col-12 d-flex flex-column align-items-center">
-        <img src="img/pp.png" class="profile-img" alt="Profile Picture">
-        <h1 class="mb-4">HAVIZS</h1>
+        <div class="glass-container d-flex flex-column align-items-center">
+          <img src="img/pp.png" class="profile-img" alt="Profile Picture" />
+          <h1 class="mb-4">HAVIZS</h1>
 
-        <div class="social-buttons">
-          <a href="https://saweria.co/havizs" target="_blank" rel="noopener noreferrer" class="btn-linktree btn-saweria">
-            <i class="fa-solid fa-sack-dollar"></i>
-            Saweria
-          </a>
+          <div class="social-buttons">
+            <a href="https://saweria.co/havizs" target="_blank" rel="noopener noreferrer"
+              class="btn-linktree btn-saweria">
+              <i class="fa-solid fa-sack-dollar"></i>
+              Saweria
+            </a>
 
-          <a href="https://saweria.co/havizs/toko-top-up" target="_blank" rel="noopener noreferrer" class="btn-linktree btn-vizstore">
-            <i class="fa-solid fa-store"></i>
-            VIZSTORE
-          </a>
+            <a href="https://saweria.co/havizs/toko-top-up" target="_blank" rel="noopener noreferrer"
+              class="btn-linktree btn-vizstore">
+              <i class="fa-solid fa-store"></i>
+              VIZSTORE
+            </a>
 
-          <a href="https://discord.gg/JuQKJKjTcx" target="_blank" rel="noopener noreferrer" class="btn-linktree btn-discord">
-            <i class="fa-brands fa-discord"></i>
-            Discord
-          </a>
+            <a href="https://discord.gg/JuQKJKjTcx" target="_blank" rel="noopener noreferrer"
+              class="btn-linktree btn-discord">
+              <i class="fa-brands fa-discord"></i>
+              Discord
+            </a>
 
-          <a href="https://docs.google.com/spreadsheets/d/12KnRGYaJpNILvt9VmCc0odeblG_rkLer0LyBRYeab0U/edit?usp=sharing"
-            target="_blank" rel="noopener noreferrer" class="btn-linktree btn-mabar">
-            <i class="fa-solid fa-gamepad"></i>
-            List Mabar VIP
-          </a>
+            <a href="https://docs.google.com/spreadsheets/d/12KnRGYaJpNILvt9VmCc0odeblG_rkLer0LyBRYeab0U/edit?usp=sharing"
+              target="_blank" rel="noopener noreferrer" class="btn-linktree btn-mabar">
+              <i class="fa-solid fa-gamepad"></i>
+              List Mabar VIP
+            </a>
 
-          <a href="https://steamcommunity.com/id/havizs/" target="_blank" rel="noopener noreferrer" class="btn-linktree btn-steam">
-            <i class="fa-brands fa-steam"></i>
-            Steam
-          </a>
+            <a href="https://steamcommunity.com/id/havizs/" target="_blank" rel="noopener noreferrer"
+              class="btn-linktree btn-steam">
+              <i class="fa-brands fa-steam"></i>
+              Steam
+            </a>
 
-          <a href="https://www.youtube.com/@havizs" target="_blank" rel="noopener noreferrer" class="btn-linktree btn-youtube">
-            <i class="fa-brands fa-youtube"></i>
-            Youtube
-          </a>
+            <a href="https://www.youtube.com/@havizs" target="_blank" rel="noopener noreferrer"
+              class="btn-linktree btn-youtube">
+              <i class="fa-brands fa-youtube"></i>
+              Youtube
+            </a>
 
-          <a href="https://www.instagram.com/hafizfaiz24?igsh=MTYybGY5eTh2NXd3eA%3D%3D&utm_source=qr"
-            target="_blank" rel="noopener noreferrer" class="btn-linktree btn-instagram">
-            <i class="fa-brands fa-instagram"></i>
-            Instagram
-          </a>
+            <a href="https://www.instagram.com/hafizfaiz24?igsh=MTYybGY5eTh2NXd3eA%3D%3D&utm_source=qr" target="_blank"
+              rel="noopener noreferrer" class="btn-linktree btn-instagram">
+              <i class="fa-brands fa-instagram"></i>
+              Instagram
+            </a>
+
+            <a href="mailto:hafizhfaiz11@gmail.com" class="btn-linktree btn-email">
+              <i class="fa-solid fa-envelope"></i>
+              Email For Business / Collab
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -209,7 +317,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
     crossorigin="anonymous"></script>
-    
+
   <!-- Basic Security / Anti-Copas Scripts -->
   <script>
     // Mencegah klik kanan (Right Click) untuk melindungi gambar dan link
